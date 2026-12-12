@@ -13,13 +13,13 @@
     "LoadPriority": 0,
     "Punchline": "Free Company tools and shared chest snapshots.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.3.0.0/AstraAddon-stable.zip",
-    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.3.0.0/AstraAddon-stable.zip",
-    "TestingAssemblyVersion": "0.3.1.0",
-    "DownloadLinkTesting": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.3.1.0/AstraAddon-testing.zip",
+    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.3.0.0/AstraAddon-testing.zip",
+    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.3.0.0/AstraAddon-testing.zip",
+    "StableAssemblyVersion": "0.3.0.0",
+    "DownloadLinkStable": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.3.0.0/AstraAddon-stable.zip",
     "IsTestingExclusive": false,
     "IsHide": false,
-    "LastUpdate": 1797040681,
+    "LastUpdate": 1797041300,
     "DownloadCount": 0
   }
 ]
