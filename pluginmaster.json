@@ -15,11 +15,11 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.2.0.0/AstraAddon-stable.zip",
     "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.2.0.0/AstraAddon-stable.zip",
-    "TestingAssemblyVersion": "0.2.0.0",
-    "DownloadLinkTesting": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.2.0.0/AstraAddon-testing.zip",
+    "TestingAssemblyVersion": "0.2.1.0",
+    "DownloadLinkTesting": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v0.2.1.0/AstraAddon-testing.zip",
     "IsTestingExclusive": false,
     "IsHide": false,
-    "LastUpdate": 1797039694,
+    "LastUpdate": 1797039863,
     "DownloadCount": 0
   }
 ]
