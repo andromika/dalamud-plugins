@@ -1,24 +1,24 @@
 [
   {
     "Author": "Mika Nephenee",
-    "Name": "ASTRA Addon",
+    "Name": "ASTRA Companion",
     "InternalName": "AstraAddon",
-    "AssemblyVersion": "1.2.0.0",
-    "Description": "Displays Free Company information, member rank permissions, and shared company chest snapshots.",
+    "AssemblyVersion": "1.3.1.0",
+    "Description": "Informações sobre o conteúdo do cofre, sinalizador de retainers, etc.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": "https://i.imgur.com/u9TfxQU.png",
-    "Punchline": "Free Company tools and shared chest snapshots.",
+    "IconUrl": "https://raw.githubusercontent.com/andromika/astra-addon/refs/heads/main/images/icon.png?token=GHSAT0AAAAAAESNCEZPHTGD46IORAAQ446M2Y6PONQ",
+    "Punchline": "Addon para membros.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.2.0.0/AstraAddon.zip",
-    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.2.0.0/AstraAddon.zip",
+    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.3.1.0/AstraAddon.zip",
+    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.3.1.0/AstraAddon.zip",
     "IsTestingExclusive": false,
     "IsHide": false,
-    "LastUpdate": 1797159807,
+    "LastUpdate": 1797160156,
     "DownloadCount": 0
   }
 ]
