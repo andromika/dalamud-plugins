@@ -3,7 +3,7 @@
     "Author": "Mika Nephenee",
     "Name": "ASTRA Addon",
     "InternalName": "AstraAddon",
-    "AssemblyVersion": "1.0.2.0",
+    "AssemblyVersion": "1.1.2.0",
     "Description": "Displays Free Company information, member rank permissions, and shared company chest snapshots.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -11,14 +11,14 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
+    "IconUrl": "https://i.imgur.com/u9TfxQU.png",
     "Punchline": "Free Company tools and shared chest snapshots.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.0.2.0/AstraAddon.zip",
-    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.0.2.0/AstraAddon.zip",
+    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.1.2.0/AstraAddon.zip",
+    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v1.1.2.0/AstraAddon.zip",
     "IsTestingExclusive": false,
     "IsHide": false,
-    "LastUpdate": 1797131164,
-    "DownloadCount": 0,
-    "IconUrl": "https://i.imgur.com/u9TfxQU.png"
+    "LastUpdate": 1797134471,
+    "DownloadCount": 0
   }
 ]
