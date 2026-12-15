@@ -3,7 +3,7 @@
     "Author": "Mika Nephenee",
     "Name": "ASTRA Companion",
     "InternalName": "AstraAddon",
-    "AssemblyVersion": "2.8.2.7",
+    "AssemblyVersion": "2.9.0.17",
     "Description": "Informações sobre o conteúdo do cofre, sinalizador de retainers, etc.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -14,11 +14,11 @@
     "IconUrl": "https://raw.githubusercontent.com/andromika/dalamud-plugins/refs/heads/main/images/astra.png",
     "Punchline": "Addon para membros.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v2.8.2.7/AstraAddon.zip",
-    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v2.8.2.7/AstraAddon.zip",
+    "DownloadLinkInstall": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v2.9.0.17/AstraAddon.zip",
+    "DownloadLinkUpdate": "https://github.com/andromika/dalamud-plugins/releases/download/astra-v2.9.0.17/AstraAddon.zip",
     "IsTestingExclusive": false,
     "IsHide": false,
-    "LastUpdate": 1797306390,
+    "LastUpdate": 1797321118,
     "DownloadCount": 0
   }
 ]
