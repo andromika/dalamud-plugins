@@ -21,9 +21,9 @@
     "DownloadLinkUpdate": "https://github.com/andromika/MountPreview/releases/latest/download/latest.zip"
   },
   {
-    "Author": "Retainer Maid Contributors",
+    "Author": "Mika Nephenee",
     "Name": "Retainer Maid",
-    "Description": "No more Retainerocalypse",
+    "Description": "An one-stop-shop for inventory management between several retainers. Particularly useful for hoarders and multiple retainers.",
     "InternalName": "RetainerMaid",
     "AssemblyVersion": "0.9.0.0",
     "TestingAssemblyVersion": null,
